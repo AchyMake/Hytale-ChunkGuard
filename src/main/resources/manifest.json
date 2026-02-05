@@ -1,0 +1,11 @@
+{
+  "Group": "org.achymake.chunkguard",
+  "Main": "org.achymake.chunkguard.ChunkGuard",
+  "Name": "ChunkGuard",
+  "Version": "1.0.0",
+  "Authors": [
+    {
+      "Name": "AchyMake"
+    }
+  ]
+}
