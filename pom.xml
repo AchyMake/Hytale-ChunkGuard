@@ -6,7 +6,7 @@
 
     <groupId>org.achymake.chunkguard</groupId>
     <artifactId>ChunkGuard</artifactId>
-    <version>87d03be09-1.0.0</version>
+    <version>aa1b071c2-1.0.1</version>
 
     <properties>
         <maven.compiler.source>25</maven.compiler.source>
@@ -25,7 +25,7 @@
         <dependency>
             <groupId>com.hypixel.hytale</groupId>
             <artifactId>Server</artifactId>
-            <version>2026.01.28-87d03be09</version>
+            <version>2026.02.06-aa1b071c2</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>

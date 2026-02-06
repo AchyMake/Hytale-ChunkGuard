@@ -1,6 +1,5 @@
 package org.achymake.chunkguard;
 
-import com.hypixel.hytale.server.core.modules.interaction.interaction.config.Interaction;
 import com.hypixel.hytale.server.core.plugin.JavaPlugin;
 import com.hypixel.hytale.server.core.plugin.JavaPluginInit;
 import org.achymake.chunkguard.commands.*;
@@ -40,7 +39,7 @@ public class ChunkGuard extends JavaPlugin {
         entityStoreRegistry.registerSystem(new DamageEvent());
         entityStoreRegistry.registerSystem(new PlaceBlock());
         entityStoreRegistry.registerSystem(new UseBlock());
-        getCodecRegistry(Interaction.CODEC).register("UseBlock_ChunkGuard", PlayerInteractSystem.class, PlayerInteractSystem.CODEC);
+        //getCodecRegistry(Interaction.CODEC).register("UseBlock_ChunkGuard", PlayerInteractSystem.class, PlayerInteractSystem.USE_CODEC);
     }
     @Override
     protected void shutdown() {

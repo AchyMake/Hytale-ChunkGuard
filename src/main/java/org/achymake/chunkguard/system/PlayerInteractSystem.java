@@ -33,7 +33,7 @@ public class PlayerInteractSystem extends UseBlockInteraction {
         return getInstance().getUniverseHandler();
     }
     @Nonnull
-    public static final BuilderCodec<PlayerInteractSystem> CODEC =
+    public static final BuilderCodec<PlayerInteractSystem> USE_CODEC =
             BuilderCodec.builder(PlayerInteractSystem.class, PlayerInteractSystem::new, SimpleBlockInteraction.CODEC)
                     .documentation("Interaction Use Event")
                     .build();
